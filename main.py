@@ -1,7 +1,6 @@
-from shlex import split
 import smtplib
 import requests
-import datetime
+
 STOCK = "TSLA"
 COMPANY_NAME = "Tesla Inc"
 
